@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yeudiel Avelar Martínez</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- CSS -->
+     <link rel="stylesheet" href="styles.css">
+    </head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">Yeudiel Avelar Martínez</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#inicio">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#acerca">Acerca de mí</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#habilidades">Habilidades</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#portafolio">Portafolio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#cv">CV</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#blog">Blog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contacto">Contacto</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section / Inicio -->
+    <section id="inicio" class="hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1 class="display-4 fw-bold">Hola, soy <span class="text-warning">Yeudiel</span></h1>
+                    <h2 class="mb-4" id="changing-text">Desarrolladora Full Stack Java</h2>
+                    <p class="lead mb-4">Apasionada por crear soluciones innovadoras y eficientes mediante el desarrollo de software. Combinando habilidades técnicas con pensamiento analítico para resolver problemas. Me gusta trabajar en equipo.</p>
+                    <div class="d-flex flex-wrap">
+                        <a href="#contacto" class="btn btn-light btn-lg me-3 mb-3">Contáctame</a>
+                        <a href="#portafolio" class="btn btn-outline-light btn-lg mb-3">Ver Proyectos</a>
+                    </div>
+                    <div class="mt-4">
+                        <a href="#" class="social-icon"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-6 text-center">
+                    <img src="img/yeu-photo.jpg" alt="Foto de perfil" class="profile-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Acerca de Mí -->
+    <section id="acerca" class="py-5">
+        <div class="container">
+            <h2 class="section-title">Acerca de Mí</h2>
+            <div class="row">
+                <div class="col-lg-6">
+                    <p class="mb-4">Soy una desarrolladora full stack con experiencia en la creación de aplicaciones web completas, desde el backend con <span class="highlight">Java y Spring Boot</span> hasta el frontend con <span class="highlight">JavaScript, HTML5 y CSS3</span>.</p>
+                    <p class="mb-4">Mi formación incluye conocimientos sólidos en bases de datos relacionales como <span class="highlight">MySQL/MariaDB</span> y experiencia en el uso de herramientas de control de versiones como <span class="highlight">Git y GitHub</span>.</p>
+                    <p class="mb-4">Además de mis habilidades técnicas, poseo competencias en metodologías ágiles como <span class="highlight">Scrum</span> y herramientas de gestión como <span class="highlight">Trello y GitHub Projects</span>.</p>
+                    <p>Mi enfoque se basa en la <span class="highlight">resolución de problemas</span>, el <span class="highlight">aprendizaje continuo</span> y la creación de soluciones que aporten valor real a los usuarios.</p>
+                </div>
+                <div class="col-lg-6">
+                    <div class="card border-0 shadow-sm">
+                        <div class="card-body p-4">
+                            <h4 class="mb-3">Información Personal</h4>
+                            <div class="contact-info">
+                                <p><i class="fas fa-user"></i> <strong>Nombre:</strong> Yeudiel</p>
+                                <p><i class="fas fa-map-marker-alt"></i> <strong>Ubicación:</strong> Teoloyucan, Estado de México, México</p>
+                                <p><i class="fas fa-envelope"></i> <strong>Email:</strong> avelar.martinezyeudiel@gmail.com</p>
+                                <p><i class="fas fa-envelope"></i> <strong>Email:</strong> yeudiel.avelar@gmail.com</p>
+                                <p><i class="fas fa-phone"></i> <strong>Teléfono:</strong> +52 55 10 11 75 88</p>
+                            </div>
+                            <h5 class="mt-4 mb-3">Intereses</h5>
+                            <div class="d-flex flex-wrap">
+                                <span class="badge bg-light text-dark me-2 mb-2 p-2">Desarrollo Web</span>
+                                <span class="badge bg-light text-dark me-2 mb-2 p-2">Análisis de Datos</span>
+                                <span class="badge bg-light text-dark me-2 mb-2 p-2">Sistemas de Gestión de Calidad</span>
+                                <span class="badge bg-light text-dark me-2 mb-2 p-2">Química de Alimentos</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Habilidades -->
+    <section id="habilidades" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="section-title">Habilidades y Tecnologías</h2>
+            <div class="row">
+                <!-- Desarrollo Backend -->
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fas fa-server"></i>
+                        </div>
+                        <h4>Desarrollo Backend</h4>
+                        <ul>
+                            <li>Java</li>
+                            <li>Spring Boot</li>
+                            <li>APIs RESTful</li>
+                            <li>Python (POO)</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Desarrollo Frontend -->
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <h4>Desarrollo Frontend</h4>
+                        <ul>
+                            <li>JavaScript</li>
+                            <li>HTML5 & CSS</li>
+                            <li>Bootstrap</li>
+                            <li>Figma</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Bases de Datos -->
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fas fa-database"></i>
+                        </div>
+                        <h4>Bases de Datos</h4>
+                        <ul>
+                            <li>SQL (MySQL/MariaDB)</li>
+                            <li>Consultas SQL</li>
+                            <li>Gestión de BD</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Herramientas de Desarrollo -->
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fas fa-tools"></i>
+                        </div>
+                        <h4>Herramientas de Desarrollo</h4>
+                        <ul>
+                            <li>Git & GitHub</li>
+                            <li>Eclipse & Spring Tool</li>
+                            <li>Vite</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Despliegue -->
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fas fa-rocket"></i>
+                        </div>
+                        <h4>Despliegue</h4>
+                        <ul>
+                            <li>Netlify</li>
+                            <li>GitHub Pages</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Metodologías & Gestión -->
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fas fa-project-diagram"></i>
+                        </div>
+                        <h4>Metodologías & Gestión</h4>
+                        <ul>
+                            <li>Scrum</li>
+                            <li>Trello & GitHub Projects</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Análisis de Datos -->
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fas fa-chart-bar"></i>
+                        </div>
+                        <h4>Análisis de Datos</h4>
+                        <ul>
+                            <li>Excel (Tablas dinámicas, gráficos)</li>
+                            <li>Power BI</li>
+                            <li>Análisis Estadístico</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Química de alimentos -->
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        <h4>Control de Calidad</h4>
+                        <ul>
+                            <li>HACCP</li>
+                            <li>Análisis químico</li>
+                            <li>Innovación de alimentos</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Control de Calidad -->
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        <h4>Control de Calidad</h4>
+                        <ul>
+                            <li>Mediciones fisicoquímicas</li>
+                            <li>Análisis de desviaciones</li>
+                            <li>Gestión y capacitación</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Habilidades Blandas -->
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h4>Habilidades Blandas</h4>
+                        <ul>
+                            <li>Liderazgo & Trabajo en equipo</li>
+                            <li>Comunicación clara</li>
+                            <li>Pensamiento analítico</li>
+                            <li>Mentalidad de crecimiento</li>
+                            <li>Organización & Priorización</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portafolio -->
+    <section id="portafolio" class="py-5">
+        <div class="container">
+            <h2 class="section-title">Portafolio</h2>
+            <p class="mb-5 text-center">Algunos de mis proyectos más destacados</p>
+            
+            <div class="row">
+                <!-- Proyecto 1 -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="project-card">
+                        <img src="https://via.placeholder.com/400x250" class="card-img-top project-img" alt="Proyecto 1">
+                        <div class="card-body">
+                            <h5 class="card-title">Sistema de Gestión de Inventarios</h5>
+                            <p class="card-text">Aplicación web full-stack para gestionar inventarios con Spring Boot en el backend y React en el frontend.</p>
+                            <div class="mb-3">
+                                <span class="badge bg-primary me-1">Java</span>
+                                <span class="badge bg-primary me-1">Spring Boot</span>
+                                <span class="badge bg-primary me-1">React</span>
+                                <span class="badge bg-primary me-1">MySQL</span>
+                            </div>
+                            <a href="#" class="btn btn-primary">Ver Detalles</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Proyecto 2 -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="project-card">
+                        <img src="https://via.placeholder.com/400x250" class="card-img-top project-img" alt="Proyecto 2">
+                        <div class="card-body">
+                            <h5 class="card-title">Plataforma de Análisis de Datos</h5>
+                            <p class="card-text">Dashboard interactivo para visualización y análisis de datos con Power BI y backend en Python.</p>
+                            <div class="mb-3">
+                                <span class="badge bg-primary me-1">Python</span>
+                                <span class="badge bg-primary me-1">Power BI</span>
+                                <span class="badge bg-primary me-1">SQL</span>
+                                <span class="badge bg-primary me-1">JavaScript</span>
+                            </div>
+                            <a href="#" class="btn btn-primary">Ver Detalles</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Proyecto 3 -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="project-card">
+                        <img src="https://via.placeholder.com/400x250" class="card-img-top project-img" alt="Proyecto 3">
+                        <div class="card-body">
+                            <h5 class="card-title">Aplicación de Control de Calidad</h5>
+                            <p class="card-text">Sistema para registrar y analizar mediciones de calidad con gráficos de control y reportes automáticos.</p>
+                            <div class="mb-3">
+                                <span class="badge bg-primary me-1">Java</span>
+                                <span class="badge bg-primary me-1">Spring Boot</span>
+                                <span class="badge bg-primary me-1">Bootstrap</span>
+                                <span class="badge bg-primary me-1">Chart.js</span>
+                            </div>
+                            <a href="#" class="btn btn-primary">Ver Detalles</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CV -->
+    <section id="cv" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="section-title">Currículum Vitae</h2>
+            <div class="row">
+                <div class="col-lg-6">
+                    <h4 class="mb-4">Experiencia Profesional</h4>
+                    
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <h5>Desarrollador Full Stack</h5>
+                            <p class="text-muted">Empresa XYZ | 2022 - Presente</p>
+                            <ul>
+                                <li>Desarrollo de APIs RESTful con Spring Boot</li>
+                                <li>Creación de interfaces responsivas con Bootstrap</li>
+                                <li>Gestión de bases de datos MySQL</li>
+                                <li>Implementación de metodologías ágiles (Scrum)</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="timeline-item">
+                            <h5>Analista de Calidad</h5>
+                            <p class="text-muted">Empresa ABC | 2020 - 2022</p>
+                            <ul>
+                                <li>Realización de mediciones fisicoquímicas</li>
+                                <li>Análisis de desviaciones y propuesta de acciones correctivas</li>
+                                <li>Capacitación de personal nuevo</li>
+                                <li>Generación de reportes estadísticos</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6">
+                    <h4 class="mb-4">Educación</h4>
+                    
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <h5>Ingeniería en Sistemas Computacionales</h5>
+                            <p class="text-muted">Universidad Ejemplo | 2016 - 2020</p>
+                            <p>Especialización en desarrollo de software y bases de datos.</p>
+                        </div>
+                        
+                        <div class="timeline-item">
+                            <h5>Certificación en Metodologías Ágiles</h5>
+                            <p class="text-muted">Institución de Certificación | 2021</p>
+                            <p>Formación en Scrum y gestión de proyectos ágiles.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-5">
+                        <h4 class="mb-4">Logros</h4>
+                        <ul>
+                            <li>Implementación exitosa de sistema de inventario que redujo tiempos de proceso en 30%</li>
+                            <li>Diseño de dashboard de análisis de datos que mejoró la toma de decisiones en 40%</li>
+                            <li>Liderazgo de equipo de 5 desarrolladores en proyecto de aplicación web</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-5">
+                <a href="#" class="btn btn-primary btn-lg">
+                    <i class="fas fa-download me-2"></i>Descargar CV Completo
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog -->
+    <section id="blog" class="py-5">
+        <div class="container">
+            <h2 class="section-title">Blog</h2>
+            <p class="mb-5 text-center">Reflexiones y artículos sobre tecnología y desarrollo</p>
+            
+            <div class="row">
+                <!-- Entrada 1 -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="blog-card">
+                        <img src="https://via.placeholder.com/400x250" class="card-img-top" alt="Blog 1">
+                        <div class="card-body">
+                            <h5 class="card-title">La Importancia del Control de Calidad en el Desarrollo de Software</h5>
+                            <p class="card-text text-muted">Publicado el 15 de Mayo, 2023</p>
+                            <p class="card-text">Explorando cómo las metodologías de control de calidad pueden aplicarse al desarrollo de software para mejorar la fiabilidad y satisfacción del usuario.</p>
+                            <a href="#" class="btn btn-outline-primary">Leer Más</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Entrada 2 -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="blog-card">
+                        <img src="https://via.placeholder.com/400x250" class="card-img-top" alt="Blog 2">
+                        <div class="card-body">
+                            <h5 class="card-title">De Analista de Calidad a Desarrollador: Mi Transición Profesional</h5>
+                            <p class="card-text text-muted">Publicado el 3 de Abril, 2023</p>
+                            <p class="card-text">Compartiendo mi experiencia personal sobre cómo las habilidades analíticas y de resolución de problemas me ayudaron en mi transición al desarrollo.</p>
+                            <a href="#" class="btn btn-outline-primary">Leer Más</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Entrada 3 -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="blog-card">
+                        <img src="https://via.placeholder.com/400x250" class="card-img-top" alt="Blog 3">
+                        <div class="card-body">
+                            <h5 class="card-title">Spring Boot vs Otros Frameworks: ¿Cuál Elegir para tu Proyecto?</h5>
+                            <p class="card-text text-muted">Publicado el 20 de Marzo, 2023</p>
+                            <p class="card-text">Un análisis comparativo de Spring Boot con otros frameworks backend, considerando factores como escalabilidad, curva de aprendizaje y casos de uso.</p>
+                            <a href="#" class="btn btn-outline-primary">Leer Más</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="section-title">Contacto</h2>
+            <p class="mb-5 text-center">¿Tienes un proyecto en mente? ¡Hablemos!</p>
+            
+            <div class="row">
+                <div class="col-lg-6 mb-4">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-body p-4">
+                            <h4 class="mb-4">Información de Contacto</h4>
+                            <div class="contact-info">
+                                <p><i class="fas fa-envelope"></i> <strong>Email:</strong> tu.email@ejemplo.com</p>
+                                <p><i class="fas fa-phone"></i> <strong>Teléfono:</strong> +XX XXX XXX XXX</p>
+                                <p><i class="fas fa-map-marker-alt"></i> <strong>Ubicación:</strong> Tu Ciudad, País</p>
+                            </div>
+                            
+                            <h5 class="mt-4 mb-3">Sígueme en</h5>
+                            <div class="d-flex">
+                                <a href="#" class="social-icon"><i class="fab fa-github"></i></a>
+                                <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                                <a href="#" class="social-icon"><i class="fas fa-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6">
+                    <div class="card border-0 shadow-sm">
+                        <div class="card-body p-4">
+                            <h4 class="mb-4">Envíame un Mensaje</h4>
+                            <form>
+                                <div class="mb-3">
+                                    <label for="name" class="form-label">Nombre</label>
+                                    <input type="text" class="form-control" id="name" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="email" class="form-label">Email</label>
+                                    <input type="email" class="form-control" id="email" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="subject" class="form-label">Asunto</label>
+                                    <input type="text" class="form-control" id="subject" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="message" class="form-label">Mensaje</label>
+                                    <textarea class="form-control" id="message" rows="5" required></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-primary">Enviar Mensaje</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h5>MiPortafolio</h5>
+                    <p>Desarrollador Full Stack apasionado por crear soluciones innovadoras.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <p>&copy; 2023 Tu Nombre. Todos los derechos reservados.</p>
+                    <div class="mt-2">
+                        <a href="#" class="text-light me-3"><i class="fab fa-github"></i></a>
+                        <a href="#" class="text-light me-3"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="text-light me-3"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-light"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Java Script -->
+     <script src="script.js"></script>
+    </body>
+</html>

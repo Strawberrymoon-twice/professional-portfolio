@@ -1,0 +1,229 @@
+ :root {
+     --primary-color: #3A1078;
+     --secondary-color: #4E31AA;
+     --accent-color: #3795BD;
+     --light-color: #F7F7F8;
+     --white: #FFFFFF;
+ }
+
+ body {
+     font-family: "Outfit", sans-serif;
+     background-color: var(--white);
+     color: #333;
+     line-height: 1.6;
+ }
+
+ h1,
+ h2,
+ h3,
+ h4,
+ h5,
+ h6 {
+     font-family: "Nunito", sans-serif;
+     font-weight: 700;
+ }
+
+ .navbar {
+     background-color: var(--white);
+     box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+ }
+
+ .navbar-brand {
+     color: var(--primary-color);
+     font-weight: 700;
+     font-size: 1.5rem;
+ }
+
+ .nav-link {
+     color: #333;
+     font-weight: 500;
+     transition: color 0.3s;
+ }
+
+ .nav-link:hover {
+     color: var(--secondary-color);
+ }
+
+ .hero-section {
+     background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+     color: var(--white);
+     padding: 100px 0;
+     margin-top: 76px;
+ }
+
+ .profile-img {
+     width: 200px;
+     height: 200px;
+     border-radius: 50%;
+     object-fit: cover;
+     border: 5px solid var(--white);
+     box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+ }
+
+ .section-title {
+     color: var(--primary-color);
+     position: relative;
+     margin-bottom: 40px;
+ }
+
+ .section-title::after {
+     content: '';
+     position: absolute;
+     bottom: -10px;
+     left: 0;
+     width: 60px;
+     height: 4px;
+     background-color: var(--accent-color);
+ }
+
+ .skill-card {
+     background-color: var(--light-color);
+     border-radius: 10px;
+     padding: 20px;
+     height: 100%;
+     transition: transform 0.3s;
+     border-left: 4px solid var(--accent-color);
+ }
+
+ .skill-card:hover {
+     transform: translateY(-5px);
+     box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+ }
+
+ .skill-icon {
+     font-size: 2rem;
+     color: var(--secondary-color);
+     margin-bottom: 15px;
+ }
+
+ .project-card {
+     border-radius: 10px;
+     overflow: hidden;
+     box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+     transition: transform 0.3s;
+     height: 100%;
+ }
+
+ .project-card:hover {
+     transform: translateY(-10px);
+ }
+
+ .project-img {
+     height: 200px;
+     object-fit: cover;
+ }
+
+ .btn-primary {
+     background-color: var(--primary-color);
+     border-color: var(--primary-color);
+ }
+
+ .btn-primary:hover {
+     background-color: var(--secondary-color);
+     border-color: var(--secondary-color);
+ }
+
+ .btn-outline-primary {
+     color: var(--primary-color);
+     border-color: var(--primary-color);
+ }
+
+ .btn-outline-primary:hover {
+     background-color: var(--primary-color);
+     border-color: var(--primary-color);
+ }
+
+ .social-icon {
+     display: inline-flex;
+     align-items: center;
+     justify-content: center;
+     width: 40px;
+     height: 40px;
+     border-radius: 50%;
+     background-color: var(--light-color);
+     color: var(--primary-color);
+     transition: all 0.3s;
+     margin-right: 10px;
+ }
+
+ .social-icon:hover {
+     background-color: var(--primary-color);
+     color: var(--white);
+     transform: translateY(-3px);
+ }
+
+ .timeline {
+     position: relative;
+     padding-left: 30px;
+ }
+
+ .timeline::before {
+     content: '';
+     position: absolute;
+     left: 0;
+     top: 0;
+     bottom: 0;
+     width: 2px;
+     background-color: var(--accent-color);
+ }
+
+ .timeline-item {
+     position: relative;
+     margin-bottom: 30px;
+ }
+
+ .timeline-item::before {
+     content: '';
+     position: absolute;
+     left: -38px;
+     top: 5px;
+     width: 12px;
+     height: 12px;
+     border-radius: 50%;
+     background-color: var(--secondary-color);
+     border: 3px solid var(--white);
+     box-shadow: 0 0 0 2px var(--accent-color);
+ }
+
+ .blog-card {
+     border-radius: 10px;
+     overflow: hidden;
+     box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+     transition: transform 0.3s;
+     height: 100%;
+ }
+
+ .blog-card:hover {
+     transform: translateY(-5px);
+ }
+
+ footer {
+     background-color: var(--primary-color);
+     color: var(--white);
+     padding: 40px 0 20px;
+ }
+
+ .highlight {
+     color: var(--secondary-color);
+     font-weight: 600;
+ }
+
+ .contact-info {
+     margin-bottom: 20px;
+ }
+
+ .contact-info i {
+     color: var(--accent-color);
+     margin-right: 10px;
+     width: 20px;
+ }
+
+
+ #textoCambiante {
+     transition: opacity 1s ease-in-out;
+     opacity: 1;
+     font-size: 2em;
+     font-family: sans-serif;
+     color: #333;
+ }
+
